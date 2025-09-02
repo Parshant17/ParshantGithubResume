@@ -29,6 +29,14 @@ Quick learner and collaborative problem-solver eager to tackle real-world challe
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)  
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)  
 
+🔐 **Cybersecurity & Networking Tools**  
+![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)  
+![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)  
+![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white)  
+![Nessus](https://img.shields.io/badge/Nessus-00B1E0?style=for-the-badge&logo=tenable&logoColor=white)  
+![Nmap](https://img.shields.io/badge/Nmap-00457C?style=for-the-badge&logo=nmap&logoColor=white)  
+
+
 🔐 Cybersecurity Tools & Practices:  
 - **Nmap | Wireshark | Metasploit | Burp Suite**  
 - **Incident Response | IAM / Zero Trust | Risk & Compliance (GDPR, PCI-DSS)**  
